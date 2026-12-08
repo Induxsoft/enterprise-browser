@@ -1,15 +1,15 @@
 {
-  "version": "3.0.4",
+  "version": "3.0.5",
   "rollout": 100,
   "min_os": "10.0.17763",
   "files": {
-    "arm64": {
-      "url": "https://appdesk.induxsoft.net/windows/app/stable/appdesk-3.0.4-arm64.exe",
-      "sha256": "80875485dc040aa73b17918e671bff3ee9ed56621178a5498a36fc0314c6d28c"
-    },
     "x64": {
-      "url": "https://appdesk.induxsoft.net/windows/app/stable/appdesk-3.0.4-x64.exe",
-      "sha256": "3caf78e09f81401892d6066f4bdeadff318290e0c3b66400988b95a158a044d9"
+      "url": "https://appdesk.induxsoft.net/windows/app/stable/appdesk-3.0.5-x64.exe",
+      "sha256": "88099494396642f4a5e468950175ca6d3f933c271f4329402705a360e958f99a"
+    },
+    "arm64": {
+      "url": "https://appdesk.induxsoft.net/windows/app/stable/appdesk-3.0.5-arm64.exe",
+      "sha256": "93310ded5ef763970065c68adf10f9ee74177b725da5878ac1788a4f36f8acd2"
     }
   }
 }
