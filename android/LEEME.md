@@ -2,9 +2,9 @@
 
 Instalar `AppDesk/appdesk.apk` (o descargarlo de https://appdesk.induxsoft.net/descargas/android/appdesk.apk).
 
-- Version: 2.0.6 (versionCode 20006)
+- Version: 2.0.7 (versionCode 20007)
 - Publicado: 2026-12-08
-- Codigo: Induxsoft/android-e-browser-2 @ a60b259
+- Codigo: Induxsoft/android-e-browser-2 @ 51c75cd
 
 Antes se llamaba e-browser (InduxsoftEbrowser). Por el identificador nuevo
 (app.induxsoft.appdesk), AppDesk se instala como una app nueva, junto a e-browser.
