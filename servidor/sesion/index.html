@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Induxsoft AppDesk · Sesión</title>
+<style>
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;margin:0;display:flex;align-items:center;
+    justify-content:center;min-height:100vh;background:#fff;color:#1f2328}
+  .c{text-align:center;padding:24px;max-width:360px}
+  h1{font-size:18px;font-weight:600;margin:0 0 8px}
+  p{font-size:14px;color:#5b6168;margin:0}
+</style>
+</head>
+<body>
+<div class="c">
+  <h1 id="t">Iniciando sesión…</h1>
+  <p id="m">Un momento.</p>
+</div>
+<script>
+// Regreso del inicio de sesion unificado de Induxsoft para AppDesk.
+// El lanzador abre el formulario en un marco con success=esta pagina?ids=@ids;
+// aqui se le pasa el ids al lanzador (postMessage) y se quita de la direccion.
+(function () {
+  var q = new URLSearchParams(location.search);
+  var ids = q.get("ids") || q.get("induxsoft_sid") || "";
+  try { history.replaceState(null, "", location.pathname); } catch (e) {}
+  var enMarco = window.parent && window.parent !== window;
+  if (ids && enMarco) {
+    window.parent.postMessage({ type: "appdesk.session", ids: ids }, "*");
+    document.getElementById("t").textContent = "Sesión iniciada";
+    return;
+  }
+  document.getElementById("t").textContent = ids ? "Sesión iniciada" : "Sin sesión";
+  document.getElementById("m").textContent = ids
+    ? "Vuelve a Induxsoft AppDesk: ya puedes cerrar esta página."
+    : "Abre Induxsoft AppDesk e inicia sesión desde su pantalla de inicio.";
+})();
+</script>
+</body>
+</html>
