@@ -1,6 +1,6 @@
 {
-  "version": 3,
+  "version": 4,
   "min_bridge": 3,
   "rollout": 100,
-  "bundle_url": "https://appdesk.induxsoft.net/android/launcher/stable/bundles/3.zip"
+  "bundle_url": "https://appdesk.induxsoft.net/android/launcher/stable/bundles/4.zip"
 }
