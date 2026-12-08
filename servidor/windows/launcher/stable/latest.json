@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "version_name": "3.0.0",
+  "min_bridge": 3,
+  "rollout": 100,
+  "bundle_url": "https://appdesk.induxsoft.net/windows/launcher/stable/bundles/3.zip",
+  "sha256": "687facb6977fe3fbcc78dc47efb56280dd630e268d3b45fa43716d651ac41247"
+}
