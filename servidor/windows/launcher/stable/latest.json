@@ -1,8 +1,8 @@
 {
-  "version": 6,
-  "version_name": "3.0.3",
+  "version": 7,
+  "version_name": "3.0.4",
   "min_bridge": 3,
   "rollout": 100,
-  "bundle_url": "https://appdesk.induxsoft.net/windows/launcher/stable/bundles/6.zip",
-  "sha256": "5d8eae2ef618fd7b4612f52c4e368f31093459b8ed602b968369afc9168267de"
+  "bundle_url": "https://appdesk.induxsoft.net/windows/launcher/stable/bundles/7.zip",
+  "sha256": "72cb1b8b4d7b6a9560e4abca988d07ddfa783ebfdf668ebd5b75797f311551b9"
 }
