@@ -1,11 +1,11 @@
-# Induxsoft AppDesk para Windows 3.0.22
+# Induxsoft AppDesk para Windows 3.0.25
 
 Un solo archivo, sin instalar nada más. Windows 10 y 11.
 
 | Equipo | Archivo | SHA-256 |
 |---|---|---|
-| Intel o AMD (la mayoría) | `x64/appdesk.exe` | `74e0e404a57e6fdf259841da4f787975f17775d0c12a5428978932316eaad7e7` |
-| ARM (Snapdragon) | `arm64/appdesk.exe` | `8d59e7472ac233ae0f6302c82fd50b78d5f843a92125fa9ae9b41295ebc2d3c8` |
+| Intel o AMD (la mayoría) | `x64/appdesk.exe` | `7e922ec4a483ffe16d9e4d52c592fa344a929702b0c13be73f069c860a865927` |
+| ARM (Snapdragon) | `arm64/appdesk.exe` | `56a8f648ff1b14ae7f667fbe18258af9133f35d149125930902643969a9c49b2` |
 
 También en https://appdesk.induxsoft.net/descargas/windows/x64/appdesk.exe (y arm64).
 
@@ -26,4 +26,4 @@ appdesk.exe help                     :: todas las opciones
 
 Las versiones anteriores quedan archivadas por versión en `../Versiones anteriores (no recomendadas)/`. Se conservan para poder volver atrás; no instalarlas salvo por esa razón.
 
-<!-- Generado por el flujo de compilación. Código: Induxsoft/windows-e-browser-2 @ 1e797d0 -->
+<!-- Generado por el flujo de compilación. Código: Induxsoft/windows-e-browser-2 @ bd4c0aa -->
