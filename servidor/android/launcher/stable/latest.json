@@ -1,6 +1,8 @@
 {
-  "version": 14,
+  "version": 17,
+  "version_name": "3.0.14",
   "min_bridge": 3,
   "rollout": 100,
-  "bundle_url": "https://appdesk.induxsoft.net/android/launcher/stable/bundles/14.zip"
+  "sha256": "4bbda57fc0578606c5e9f3fb6e0618e56db3ddb1d968742056bb8fc4d478e18f",
+  "bundle_url": "https://appdesk.induxsoft.net/android/launcher/stable/bundles/17.zip"
 }
